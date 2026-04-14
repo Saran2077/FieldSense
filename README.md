@@ -17,10 +17,9 @@ Advanced Plant Growth Simulation Engine built with the MERN stack.
 ## Setup Instructions
 
 ### Backend
-1. Ensure MongoDB is running locally on port 27017, or update `.env` `MONGO_URI`.
-2. Navigate to `backend/`
-3. Run `npm install`
-4. Run `node app.js`
+1. Navigate to `backend/`
+2. Run `npm install`
+3. Run `node app.js`
 
 ### Frontend
 1. Navigate to `frontend/`
